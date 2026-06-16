@@ -1,0 +1,25 @@
+.aside__block {
+  width: 100%;
+  padding: 50px 0;
+  background-color: var(--bcc);
+  margin-top: 20px;
+}
+@media (min-width: 744px) {
+  .aside__container {
+    display: flex;
+    justify-content: space-around;
+   
+    flex-wrap: wrap;
+  }
+
+  .aside__block {
+    width: calc(50% - 3.8rem);
+  }
+}
+@media (min-width: 1280px) {
+  
+  .aside__block {
+    width: calc(100% / 3.3);
+  }
+}
+

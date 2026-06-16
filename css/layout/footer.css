@@ -1,0 +1,25 @@
+.footer{
+    margin-top: 20px;
+    padding: 50px 0;
+    background-color: var(--bc);
+    width: 100%;
+}
+.paragraf     
+{
+    font-size: 1.3rem;
+    color: white;
+    text-align: center;
+    background-color: var(--bc);
+    font-weight: 900;
+}
+
+@media screen and (min-width: 744px) {
+  .paragraf{
+    font-size: 1.5rem;
+  }
+}
+@media screen and (min-width: 1280px) {
+  .paragraf{
+    font-size: 2rem;
+  }
+}
